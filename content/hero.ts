@@ -15,5 +15,5 @@ export const HERO: {
   },
   badgeSrc: "/myProfile.png",
   name: { ko: "이호재", en: "Hojae Lee" },
-  role: "Web3 Builder & Educator",
+  role: "DevRel @ Maroo",
 };

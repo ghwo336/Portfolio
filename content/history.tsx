@@ -15,7 +15,22 @@ export type HistoryRow = {
 
 export const HISTORY_ROWS: HistoryRow[] = [
   {
-    period: "2026.07 ~",
+    period: "2026.11 ~",
+    body: {
+      ko: (
+        <>
+          <b>Shardlab</b> Maroo DevRel
+        </>
+      ),
+      en: (
+        <>
+          <b>Shardlab</b> DevRel, Maroo
+        </>
+      ),
+    },
+  },
+  {
+    period: "2026.07 ~ 2026.12",
     body: {
       ko: (
         <>
@@ -90,17 +105,16 @@ export const HISTORY_ROWS: HistoryRow[] = [
     },
   },
   {
-    period: "2023.03 ~",
+    period: "2023.03 ~ 2027.02",
     body: {
       ko: (
         <>
-          <b>홍익대학교</b> 컴퓨터공학과 재학 (2027.02 졸업 예정)
+          <b>홍익대학교</b> 컴퓨터공학과 졸업
         </>
       ),
       en: (
         <>
-          <b>Hongik University</b> Dept. of Computer Engineering (graduating
-          Feb 2027)
+          <b>Hongik University</b> B.S. in Computer Engineering
         </>
       ),
     },

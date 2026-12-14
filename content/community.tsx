@@ -11,12 +11,12 @@ export const COMMUNITY: CardItem[] = [
   {
     title: both("BAY(Blockchain at Yonsei)"),
     meta: {
-      ko: "18기 개발팀장, 2026.07 ~ 현재",
-      en: "18TH-COHORT DEV TEAM LEAD, 2026.07 ~ PRESENT",
+      ko: "18기 개발팀장, 2026.07 ~ 2026.12",
+      en: "18TH-COHORT DEV TEAM LEAD, 2026.07 ~ 2026.12",
     },
     body: {
-      ko: "온보딩팀을 거쳐 지금은 개발팀장으로 운영진을 맡고 있습니다. 학회 개발 세션을 기획하고 geth 코어 스터디를 이끌고 있습니다.",
-      en: "Started on the onboarding team, and now serve in the club's leadership as dev team lead. I plan the club's dev sessions and run the geth core study.",
+      ko: "온보딩팀을 거쳐 개발팀장으로 운영진을 맡았습니다. 학회 개발 세션을 기획하고 geth 코어 스터디를 이끌었습니다.",
+      en: "Started on the onboarding team, then served in the club's leadership as dev team lead. I planned the club's dev sessions and ran the geth core study.",
     },
   },
   {

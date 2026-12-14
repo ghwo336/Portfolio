@@ -19,8 +19,8 @@ export const EDUCATION_PARAGRAPHS: Localized<ReactNode>[] = [
       <>
         BAY(Blockchain at Yonsei) 18기 개발팀장으로, geth(Go-Ethereum)
         코드베이스를 직접 분석해 강의자료를 만들고 매주 목요일 한 시간씩
-        강의하고 퀴즈로 복습을 돕습니다. Go도 geth도 처음인 학회원이 EVM
-        클라이언트 내부까지 따라올 수 있게 커리큘럼을 짭니다. 강의자료는{" "}
+        강의하고 퀴즈로 복습을 도왔습니다. Go도 geth도 처음인 학회원이 EVM
+        클라이언트 내부까지 따라올 수 있게 커리큘럼을 짰습니다. 강의자료는{" "}
         <a href={LECTURES_URL} target="_blank" rel="noopener noreferrer">
           baydev.pelicanlab.dev
         </a>
@@ -31,9 +31,9 @@ export const EDUCATION_PARAGRAPHS: Localized<ReactNode>[] = [
     en: (
       <>
         As the 18th-cohort dev team lead at BAY (Blockchain at Yonsei), I
-        analyze the geth (Go-Ethereum) codebase, write the lecture materials,
-        teach a one-hour session every Thursday, and help members review with
-        quizzes. The curriculum is designed so members new to both Go and geth
+        analyzed the geth (Go-Ethereum) codebase, wrote the lecture materials,
+        taught a one-hour session every Thursday, and helped members review with
+        quizzes. The curriculum was designed so members new to both Go and geth
         can follow all the way into the internals of an EVM client. Materials
         are self-hosted at{" "}
         <a href={LECTURES_URL} target="_blank" rel="noopener noreferrer">
